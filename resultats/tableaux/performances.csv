@@ -1,0 +1,6 @@
+Portefeuille,Rendement quotidien (%),Écart-type quotidien (%),Rendement annualisé (%),Volatilité annualisée (%),Sharpe annualisé
+Équipondéré,0.0797,1.0019,20.0800,15.9048,1.1109
+PVM (avec VAD),0.0264,0.8926,6.6512,14.1704,0.2992
+Tangent (avec VAD),1.3151,7.8627,331.3938,124.8168,2.6357
+PVM (sans VAD),0.0303,0.8935,7.6457,14.1834,0.3691
+Tangent (sans VAD),0.2302,1.5795,58.0033,25.0731,2.2172
